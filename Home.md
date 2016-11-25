@@ -1,5 +1,15 @@
 Welcome to the chalab wiki!
 
-Table of content:
+# Table of content:
 
-- [Some page](Help:-Wizard-‐-Challenge)
+
+[Wizard Home Page](https://github.com/CodalabOrg/chalab/wiki/Help:-Wizard-‐-Home)
+
+## Edit a challenge
+
+[Wizard Home Page](https://github.com/CodalabOrg/chalab/wiki/Help:-Wizard-‐-Challenge)
+
+### Data:
+
+- [Pick a dataset](https://github.com/CodalabOrg/chalab/wiki/Help:-Wizard-‐-Challenge-‐-Data.pick)
+- [Edit your dataset](https://github.com/CodalabOrg/chalab/wiki/Help:-Wizard-‐-Challenge-‐-Data)
