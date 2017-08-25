@@ -29,7 +29,7 @@ In this version of Chalab, datasets must be formatted in the AutoML format:
 <li><strong>task</strong> = 'regression', 'binary.classification', 'multiclass.classification', or 'multilabel.classification'.</li>
 <li>target_type = 'Numerical' or 'Binary' (we do not use categorical targets; multiclass problems for c classes have c binary targets).</li>
 <li>feat_type = 'Numerical', 'Categorical', or 'Binary'.</li>
-<li><strong>metric</strong> = 'r2_metric', 'auc_metric', 'bac_metric', 'f1_metric', or 'pac_metric'.</li>
+<li><strong>metric</strong> = An AutoML metric such as'r2_metric', 'auc_metric', 'bac_metric', 'f1_metric', 'pac_metric', or your own metric.</li>
 <li>feat_num = number or variables (or features), i.e. number of columns of the data matrix.</li>
 <li>target_num = number of target values (1 for regression and same as label_num for classification problems, because we do not use categorical targets)</li>
 <li>label_num = number of labels for classification problems (same as target_num or NA for regression).</li>
