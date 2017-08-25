@@ -2,8 +2,8 @@ This page lets you define the metric by which the score that will be displayed o
 Provide in the field "Name of the metric function" a function name that MATCHES the name of one of the functions in your python file. Other functions may be provided. <br>
 The argument 'solution' contains the 'ground truth' of the values to be predicted (provided by the organizers), samples in lines, values in columns. <br>
 The argument 'prediction' contains the corresponding predicted values (provided by the challenge participants). <br>
-<p> You may also select from a set of default metrics that were supplied in the AutoMl challenge.
- The scores are taken from the following list:</p>
+<p> You may also select from a set of default metrics that were supplied in the AutoML challenge. All such metrics are re-scaled such that "guessing at random" gives a score around 0 and perfect prediction gives a score of 1. Negative scores are possible (worse than chance).
+<p>The scores are taken from the following list:</p>
 <ul>
 <li><strong><a href="http://en.wikipedia.org/wiki/Coefficient_of_determination">R2</a></strong>: R-square or "coefficient of determination" used for regression problems: <span style="color: #3333ff;"><strong>R2 = 1-MSE/VAR</strong></span>, where MSE=&lt; <small></small>(y<small>i</small> - q<small>i</small>)<sup>2</sup>&gt; is the mean-square-error and VAR= &lt; (y<small>i </small>- m)<sup>2</sup>&gt; is the variance, with m=&lt; y<small>i </small>&gt;.</li>
 <li><strong>ABS</strong>: A coefficient similar to the R2 but based on mean absolute error (MAE) and mean absolute deviation (MAD): <span style="color: #3333ff;"><strong>ABS =&nbsp; </strong><strong>1-MAE/MAD</strong></span>, with MAE=&lt; abs(y<small>i </small>- q<small>i</small>) &gt; and MAD=&lt; abs(y<small>i </small>- m) &gt;.</li>
