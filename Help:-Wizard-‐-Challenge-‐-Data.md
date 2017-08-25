@@ -25,7 +25,7 @@ If the data are supplied without a split into train, valid(ation) and test sets,
 <li>Sparse binary matrices are represented lists of indices of non zero feature values. Each line contains the list representing one sample.</li>
 <li>Sparse numeric matrices include lists of pairs "index:value". Each line contains the list representing one sample.</li>
 </ul>
-<li><strong>Solution files</strong>: Target values (one value or vector per line, corresponding to the target values of one sample). The solution files of the validation and test data are omitted. The goal of the challenge is to produce prediction values for these solution files.</li>
+<li><strong>Solution files</strong>: Target values (one value or vector per line, corresponding to the target values of one sample). The solution files of the validation and test data are hidden to the participants. The goal of the challenge is to produce prediction values for these solution files.</li>
 </ul>
 
 <p> Unrecognized file names will be ignored by Chalab. However, optionally, several other helper files may be provided, including:
