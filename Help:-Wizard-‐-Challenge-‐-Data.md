@@ -30,19 +30,17 @@ If the data are supplied without a split into train, valid(ation) and test sets,
 
 <p> Unrecognized file names will be ignored by Chalab. However, optionally, several other helper files may be provided, including:
 <ul>
-<li>DataName_feat.name</li>
-<li>DataName_label.name</li>
+<li>DataName_feat.name (will be made available to the participants)</li>
+<li>DataName_label.name (will be made available to the participants)</li>
 </ul>
 The files DataName.feat_name and DataName.label_name provide the column headers of data files (features) and solution files (labels) respectively. They are text files with one entry per line (for each column header).
 <p> We also encourage the organizers to supply documentation files:
 <ul>
-<li>DataName_public.info</li>
-<li>DataName_private.info</li>
+<li>DataName_public.info (will be made available to the participants)</li>
+<li>DataName_private.info (will be kept confidential)</li>
 </ul>
-The file [DataName]_public.info will be made available to the participants, while the file [DataName]_private.info is only available to organizers. 
 
-
-<p>The [DataName]_public.info file contains the following fields: </p>
+<p>The DataName_public.info file contains the following fields: </p>
 <ul>
 <li>usage = 'Challenge name'.</li>
 <li>name = 'DataName' (dataset short nickname to be used in file names).</li>
@@ -62,8 +60,6 @@ The file [DataName]_public.info will be made available to the participants, whil
 <li><strong>time_budget</strong> = the time budget in seconds. In this version of Chalab, we impose a maximum of 500 seconds of execution time per submission.</li>
 </ul>
 <p><small></small> Three fields are of particular importance: <strong>task</strong>, <strong>metric</strong>, and <strong>time_budget</strong>. They vary from dataset to dataset. If code is submitted, training and testing must be done within the time budget, including data reading and result writing to file. The results will be evaluated with the given metric for the given task. Some metrics are computed differently for multilabel and multiclass classification. WARNING: Editing the "info" file with an editor may introduce special characters that will render it unreadable by our sample code. In round 0, we used data from previous challenges to carve out tasks illustrating various difficulties you might encounter in this new challenge:</p>
-<ul>
-
 <p>The DataName_private.info file contains the following fields: </p>
 
 <ul>
