@@ -10,8 +10,9 @@ In this version of Chalab, datasets must be formatted in the AutoML format:
 <li>[DataName]_test.data</li>
 <li>[DataName]_test.solution</li>
 <li>[DataName]_public.info</li>
+<li>[DataName]_private.info</li>
 </ul>
-<p>where [DataName] is the dataset name. The files should be <b>put under a directory of name DataName/</b> and zipped. The file [DataName]_public.info is OPTIONAL. We use several formats:</p>
+<p>where [DataName] is the dataset name. The files should be <b>put under a directory of name DataName/</b> and zipped. The files [DataName]_public.info and [DataName]_private.info are OPTIONAL. They provide meta data. The file [DataName]_public.info will be made available to the participants, while the file [DataName]_private.info is only available to organizers. We use several data formats:</p>
 <ul>
 <li><strong>Data files</strong>:
 <ul>
@@ -22,10 +23,10 @@ In this version of Chalab, datasets must be formatted in the AutoML format:
 </li>
 <li><strong>Solution files</strong>: Target values (one value or vector per line, corresponding to the target values of one sample). The solution files of the validation and test data are omitted. The goal of the challenge is to produce prediction values for these solution files.</li>
 </ul>
-<p>The info file contains the following fields: <small></small></p>
+<p>The [DataName]_public.info file contains the following fields: </p>
 <ul>
 <li>usage = 'Challenge name'.</li>
-<li>name = dataset name.</li>
+<li>name = 'DataName' (dataset short nickname to be used in file names).</li>
 <li><strong>task</strong> = 'regression', 'binary.classification', 'multiclass.classification', or 'multilabel.classification'.</li>
 <li>target_type = 'Numerical' or 'Binary' (we do not use categorical targets; multiclass problems for c classes have c binary targets).</li>
 <li>feat_type = 'Numerical', 'Categorical', or 'Binary'.</li>
@@ -39,7 +40,43 @@ In this version of Chalab, datasets must be formatted in the AutoML format:
 <li>has_categorical = existence of categorical variable (yes=1, no=0).</li>
 <li>has_missing = existence of missing values (yes=1, no=0).</li>
 <li>is_sparse = the data matrix is a sparse matrix (yes=1, no=0).</li>
-<li><strong>time_budget</strong> = the time budget in seconds.</li>
+<li><strong>time_budget</strong> = the time budget in seconds. In this version of Chalab, we impose a maximum of 500 seconds of execution time per submission.</li>
 </ul>
 <p><small></small> Three fields are of particular importance: <strong>task</strong>, <strong>metric</strong>, and <strong>time_budget</strong>. They vary from dataset to dataset. If code is submitted, training and testing must be done within the time budget, including data reading and result writing to file. The results will be evaluated with the given metric for the given task. Some metrics are computed differently for multilabel and multiclass classification. WARNING: Editing the "info" file with an editor may introduce special characters that will render it unreadable by our sample code. In round 0, we used data from previous challenges to carve out tasks illustrating various difficulties you might encounter in this new challenge:</p>
 <ul>
+
+<p>The [DataName]_private.info file contains the following fields: </p>
+
+<ul>
+<li>title = 'Original data title/name.'
+<li>keywords = Any relevant keyword, for example: 'text.classification,document.processing'
+<li>authors = 'List of original data providers.'
+<li>resource_url = 'URL of where the data came from'
+<li>contact_name = 'Name of the person who formatted the data'
+<li>contact_url = 'URL of the contact person (to avoid listing the email)'
+<li>license = 'URL of a license, e.g. nay open data license such as http://creativecommons.org/about/cc0'
+<li>date_created = 'Date of data release'
+<li>past_usage = 'Whether the data were used in other challenges or benchmarks or in published papers.'
+<li>description = 'Detailed data description.'
+<li>preparation = 'How the data were prepared, preprocessed. Methods for anonymizing, subsampling, etc.'
+<li>representation = 'What the features represent (e.g. word frequencies in a document, pixels, etc.'
+<li>real_feat_num = An integer number indicating the number of "true" (informative) features.
+<li>probe_num = An integer number indicating the number of "fake" distractor features (probes).
+<li>frac_probes = Fraction of probes (i.e. probe_num/(probe_num+real_feat_num)
+<li>feat_type = { 'Numerical' 'Categorical' 'Binary' } # do not change that
+<li>feat_type_freq = [     1     0     0 ] # These 3 numbers add up to one, they indicate the fraction of different types of features 'Numerical'/'Categorical'/'Binary'
+<li>label_names = { 'label1' 'label2' etc. 'labeln' } # Column header of the solution files indicating the names of the labels in multi-label or multi-class tasks.
+<li>train_label_freq = [ 0.00971176 0.00415485 etc. 0.0715763 ] # Frequency of the labels in training data
+<li>train_label_entropy = 0.781311 # Entropy of the labels in training data
+<li>train_sparsity = 0.998401 # Sparsity of training data (a number between 0 and 1 indicating the fraction of features having 0 value).
+<li>train_frac_missing =     0 # The fraction of missing values in training data.
+<li>valid_label_freq = [ 0.0094996 0.00395019 etc. 0.0710078 ]  # Frequency of the labels in validation data
+<li>valid_label_entropy = 0.780359 # Entropy of the labels in validation data
+<li>valid_sparsity = 0.998397 # Sparsity of validation data
+<li>valid_frac_missing =     0 # The fraction of missing values in validation data.
+<li>test_label_freq = [ 0.00999453 0.00395133 etc. 0.0719716 ] # Frequency of the labels in test data
+<li>test_label_entropy = 0.781757 # Entropy of the labels in test data
+<li>test_sparsity = 0.998401 # Sparsity of test data
+<li>test_frac_missing =     0 # The fraction of missing values in test data.
+<li>train_data_aspect_ratio = 3.81305 # Ratio of number of features over the number of training examples.
+</ul>
