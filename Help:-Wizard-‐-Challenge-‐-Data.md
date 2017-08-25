@@ -39,7 +39,8 @@ The files DataName.feat_name and DataName.label_name provide the column headers 
 <li>DataName_public.info (will be made available to the participants)</li>
 <li>DataName_private.info (will be kept confidential)</li>
 </ul>
-You may supply only a subset of all information entries. <br>
+You may supply only a subset of all information entries. 
+<p>
 <p>The DataName_public.info file contains the following fields: </p>
 <ul>
 <li>usage = 'Challenge name'.</li>
