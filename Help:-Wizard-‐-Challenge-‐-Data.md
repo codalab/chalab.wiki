@@ -6,7 +6,7 @@ In this version of Chalab, datasets must be formatted in the AutoML format:
     <li>DataName.data
     <li>DataName.solution
 </ul>
-where DataName is the dataset name, OR [SPLIT VERSION]:
+<p>OR [SPLIT VERSION]:
 <ul>
 <li>DataName_train.data</li>
 <li>DataName_train.solution</li>
@@ -16,6 +16,14 @@ where DataName is the dataset name, OR [SPLIT VERSION]:
 <li>DataName_test.solution</li>
 </ul>
 If the data are supplied without a split into train, valid(ation) and test sets, Chalab will perform the split. However, it is sometimes better that the organizers perform the split themselves. For example, the organizers may want NOT to mix data from different sources in the training and {validation and test} sets. In a speaker independent speech recognition task, for instance, one should have different speakers for training and testing. Chalab would not take that into account and would perform a random split mixing data from all speakers in all sets.
+We use several data formats:</p>
+
+<ul style="list-style: none;">
+<li>Full matrices are represented as space delimited numeric value tables, samples in lines and features in columns.</li>
+<li>Sparse binary matrices are represented lists of indices of non zero feature values. Each line contains the list representing one sample.</li>
+<li>Sparse numeric matrices include lists of pairs "index:value". Each line contains the list representing one sample.</li>
+</ul>
+<br>
 <p> Unrecognized file names will be ignored by Chalab. However, optionally, several other helper files may be provided, including:
 <ul>
 <li>DataName_feat.name</li>
@@ -27,13 +35,7 @@ The files DataName.feat_name and DataName.label_name provide the column headers 
 <li>DataName_public.info</li>
 <li>DataName_private.info</li>
 </ul>
-The files DataName_public.info and DataName_private.info are OPTIONAL. They provide meta data. The file [DataName]_public.info will be made available to the participants, while the file [DataName]_private.info is only available to organizers. We use several data formats:</p>
-
-<ul style="list-style: none;">
-<li>Full matrices are represented as space delimited numeric value tables, samples in lines and features in columns.</li>
-<li>Sparse binary matrices are represented lists of indices of non zero feature values. Each line contains the list representing one sample.</li>
-<li>Sparse numeric matrices include lists of pairs "index:value". Each line contains the list representing one sample.</li>
-</ul>
+The file [DataName]_public.info will be made available to the participants, while the file [DataName]_private.info is only available to organizers. 
 </li>
 <li><strong>Solution files</strong>: Target values (one value or vector per line, corresponding to the target values of one sample). The solution files of the validation and test data are omitted. The goal of the challenge is to produce prediction values for these solution files.</li>
 </ul>
@@ -59,7 +61,7 @@ The files DataName_public.info and DataName_private.info are OPTIONAL. They prov
 <p><small></small> Three fields are of particular importance: <strong>task</strong>, <strong>metric</strong>, and <strong>time_budget</strong>. They vary from dataset to dataset. If code is submitted, training and testing must be done within the time budget, including data reading and result writing to file. The results will be evaluated with the given metric for the given task. Some metrics are computed differently for multilabel and multiclass classification. WARNING: Editing the "info" file with an editor may introduce special characters that will render it unreadable by our sample code. In round 0, we used data from previous challenges to carve out tasks illustrating various difficulties you might encounter in this new challenge:</p>
 <ul>
 
-<p>The [DataName]_private.info file contains the following fields: </p>
+<p>The DataName_private.info file contains the following fields: </p>
 
 <ul>
 <li>title = 'Original data title/name.'
