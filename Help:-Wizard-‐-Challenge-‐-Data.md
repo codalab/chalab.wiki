@@ -2,12 +2,12 @@ In this version of Chalab, datasets must be formatted in the AutoML format:
 
 <p><em><strong>Organizers are encouraged to propose tasks of <b>CLASSIFICATION</b> (binary, multi-label, or multi-class) or <b>REGRESSION</b> (predictions of a continuous variable). The datasets can cover a wide range of application areas, such as pharmacology, medicine, marketing, ecology, text, image, video and speech processing and span a range difficulties (sparsity, missing data, noise, categorical variables, etc.). BUT, all datasets must be pre-formatted in a <b>fixed-length feature-based representation</b>. The number of variables and samples can vary between thousands and millions. BUT, the size of the zipped achieve containing ALL the data, must <b>not exceed 200 MB</b>.</strong></em></p>
 <p>The data files should be <b>put under a directory of name DataName/</b>, where DataName is the dataset name, and zipped. They should include the following text files [UNSPLIT VERSION]:
-<ul style="list-style: none;">
+<ul>
     <li>DataName.data
     <li>DataName.solution
 </ul>
 where DataName is the dataset name, OR [SPLIT VERSION]:
-<ul style="list-style: none;">
+<ul>
 <li>DataName_train.data</li>
 <li>DataName_train.solution</li>
 <li>DataName_valid.data</li>
@@ -16,16 +16,18 @@ where DataName is the dataset name, OR [SPLIT VERSION]:
 <li>DataName_test.solution</li>
 </ul>
 If the data are supplied without a split into train, valid(ation) and test sets, Chalab will perform the split. However, it is sometimes better that the organizers perform the split themselves. For example, the organizers may want NOT to mix data from different sources in the training and {validation and test} sets. In a speaker independent speech recognition task, for instance, one should have different speakers for training and testing. Chalab would not take that into account and would perform a random split mixing data from all speakers in all sets.
-Optionally, other files may be provided, including:
-<ul style="list-style: none;">
+<p> Unrecognized file names will be ignored by Chalab. However, optionally, several other helper files may be provided, including:
+<ul>
 <li>DataName_feat.name</li>
 <li>DataName_label.name</li>
+</ul>
+The files DataName.feat_name and DataName.label_name provide the column headers of data files (features) and solution files (labels) respectively. They are text files with one entry per line (for each column header).
+<p> We also encourage the organizers to supply documentation files:
+<ul>
 <li>DataName_public.info</li>
 <li>DataName_private.info</li>
 </ul>
-Unrecognized file names will be ignored by Chalab.
-<p>The files DataName.feat_name and DataName.label_name provide the column headers of data files (features) and solution files (labels) respectively. They are text files with one entry per line (for each column header).
-<p>The files DataName_public.info and DataName_private.info are OPTIONAL. They provide meta data. The file [DataName]_public.info will be made available to the participants, while the file [DataName]_private.info is only available to organizers. We use several data formats:</p>
+The files DataName_public.info and DataName_private.info are OPTIONAL. They provide meta data. The file [DataName]_public.info will be made available to the participants, while the file [DataName]_private.info is only available to organizers. We use several data formats:</p>
 
 <ul style="list-style: none;">
 <li>Full matrices are represented as space delimited numeric value tables, samples in lines and features in columns.</li>
