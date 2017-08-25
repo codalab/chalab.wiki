@@ -1,34 +1,34 @@
 In this version of Chalab, datasets must be formatted in the AutoML format:
 
 <p><em><strong>Organizers are encouraged to propose tasks of <b>CLASSIFICATION</b> (binary, multi-label, or multi-class) or <b>REGRESSION</b> (predictions of a continuous variable). The datasets can cover a wide range of application areas, such as pharmacology, medicine, marketing, ecology, text, image, video and speech processing and span a range difficulties (sparsity, missing data, noise, categorical variables, etc.). BUT, all datasets must be pre-formatted in a <b>fixed-length feature-based representation</b>. The number of variables and samples can vary between thousands and millions. BUT, the size of the zipped achieve containing ALL the data, must <b>not exceed 200 MB</b>.</strong></em></p>
-<p>IMPORTANT: The data files should be <b>put under a directory of name DataName/</b> and zipped. They should include the following text files [UNSPLIT VERSION]:
-<ul>
-    [DataName].data
-    [DataName].solution
+<p>The data files should be <b>put under a directory of name DataName/</b>, where DataName is the dataset name, and zipped. They should include the following text files [UNSPLIT VERSION]:
+<p> DataName/
+<ul style="list-style: none;">
+    <li>DataName.data
+    <li>DataName.solution
 </ul>
-where [DataName] is the dataset name, OR [SPLIT VERSION]:
-<ul>
-<li>[DataName]_train.data</li>
-<li>[DataName]_train.solution</li>
-<li>[DataName]_valid.data</li>
-<li>[DataName]_valid.solution</li>
-<li>[DataName]_test.data</li>
-<li>[DataName]_test.solution</li>
+where DataName is the dataset name, OR [SPLIT VERSION]:
+<ul style="list-style: none;">
+<li>DataName_train.data</li>
+<li>DataName_train.solution</li>
+<li>DataName_valid.data</li>
+<li>DataName_valid.solution</li>
+<li>DataName_test.data</li>
+<li>DataName_test.solution</li>
 </ul>
 If the data are supplied without a split into train, valid(ation) and test sets, Chalab will perform the split. However, it is sometimes better that the organizers perform the split themselves. For example, the organizers may want NOT to mix data from different sources in the training and {validation and test} sets. In a speaker independent speech recognition task, for instance, one should have different speakers for training and testing. Chalab would not take that into account and would perform a random split mixing data from all speakers in all sets.
 Optionally, other files may be provided, including:
-<ul>
-<li>[DataName]_feat.name</li>
-<li>[DataName]_label.name</li>
-<li>[DataName]_public.info</li>
-<li>[DataName]_private.info</li>
+<ul style="list-style: none;">
+<li>DataName_feat.name</li>
+<li>DataName_label.name</li>
+<li>DataName_public.info</li>
+<li>DataName_private.info</li>
 </ul>
 Unrecognized file names will be ignored by Chalab.
-The files [DataName].feat_name and [DataName].label_name provide the column headers of data files (features) and solution files (labels) respectively. They are text files with one entry per line (for each column header).
-The files [DataName]_public.info and [DataName]_private.info are OPTIONAL. They provide meta data. The file [DataName]_public.info will be made available to the participants, while the file [DataName]_private.info is only available to organizers. We use several data formats:</p>
-<ul>
-<li><strong>Data files</strong>:
-<ul>
+<p>The files DataName.feat_name and DataName.label_name provide the column headers of data files (features) and solution files (labels) respectively. They are text files with one entry per line (for each column header).
+<p>The files DataName_public.info and DataName_private.info are OPTIONAL. They provide meta data. The file [DataName]_public.info will be made available to the participants, while the file [DataName]_private.info is only available to organizers. We use several data formats:</p>
+
+<ul style="list-style: none;">
 <li>Full matrices are represented as space delimited numeric value tables, samples in lines and features in columns.</li>
 <li>Sparse binary matrices are represented lists of indices of non zero feature values. Each line contains the list representing one sample.</li>
 <li>Sparse numeric matrices include lists of pairs "index:value". Each line contains the list representing one sample.</li>
