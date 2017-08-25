@@ -1,1 +1,2 @@
-This page shows the list of challenge you've created.
+This page shows the list of challenges you have created.
+The "Create New Challenge" button allows you to create a new challenge, following a given template. The template depends on the group you are in. This can be changed by editing "Actual group" in your Profile.
