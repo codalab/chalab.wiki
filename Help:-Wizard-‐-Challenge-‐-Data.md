@@ -30,15 +30,16 @@ If the data are supplied without a split into train, valid(ation) and test sets,
 
 <p> Unrecognized file names will be ignored by Chalab. However, optionally, several other helper files may be provided, including:
 <ul>
-<li>DataName_feat.name (will be made available to the participants)</li>
-<li>DataName_label.name (will be made available to the participants)</li>
+<li>DataName_feat.name </li>
+<li>DataName_label.name </li>
 </ul>
-The files DataName.feat_name and DataName.label_name provide the column headers of data files (features) and solution files (labels) respectively. They are text files with one entry per line (for each column header).
+The files DataName.feat_name and DataName.label_name provide the column headers of data files (features) and solution files (labels) respectively. They are text files with one entry per line (for each column header). These two files will be made available to the participants. They can be useful for data visualisation purposes. <br>
 <p> We also encourage the organizers to supply documentation files:
 <ul>
 <li>DataName_public.info (will be made available to the participants)</li>
 <li>DataName_private.info (will be kept confidential)</li>
 </ul>
+You may supply only a subset of all information entries.
 
 <p>The DataName_public.info file contains the following fields: </p>
 <ul>
