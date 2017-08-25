@@ -1,3 +1,4 @@
-This page allows you to make a challenge that you created available to others as a template. You can also customize the menus for choosing datasets and metrics.
-<p> If you add everyone in your group, this template will be visible to all Chalab users. Otherwise, only members of the groups that you specify can see it. If you add a person who is not yet registered to Chalab, upon registration with the specified email, that person will automatically be added to the group and share the specific template.
+This page allows you to make a challenge that you created available to others as a template. Members of a "group" get a special customized "Create a New Challenge" button, which initializes the Wizard to a challenge template of your choice. You can also customize the menus for choosing datasets and metrics, which will appear in pages of the Wizard.
+<p> The list of templates you make available to others will be seen by them in their Profile page, under the "Actual group" list, which they can choose from.
+<p> Toggle your group visibility from "Private" to "Public" to make your template available to everyone. It will then be visible to all Chalab users. Otherwise, only members that you specify can see it. 
 <p> WARNING: In principle, you should NOT select as a template a challenge that was never built, i.e. that did not pass all checks.
