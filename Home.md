@@ -12,6 +12,8 @@ The Chalab challenge design includes 6 steps:
 Data science challenges designed with Chalab propose supervised learning tasks of CLASSIFICATION or REGRESSION.
 You must prepare your dataset in the [AutoML challenge](https://competitions.codalab.org/competitions/2321) format, which supports data represented as feature vectors. Full and sparse (LIBSVM-style) formats are supported. See the
 [data](https://github.com/CodalabOrg/chalab/wiki/Help:-Wizard-‐-Challenge-‐-Data) page for details. We supply several example datasets, which you can choose from in a menu, if you are not ready yet to upload your own data.
+<p> If you are new to challenge organization, you should know that if there is a flaw in your dataset that participants can turn to their advantage, some participant will find it! Read this [paper](https://www.cs.umb.edu/~ding/history/470_670_fall_2011/papers/cs670_Tran_PreferredPaper_LeakingInDataMining.pdf) on data leakage.
+<p> If you wonder how large your dataset should be: no dataset is ever too large, data is EVERYTHING. Remember what Perter Norvig (director of research at Google) said: “We don't have better algorithms than anyone else; we just have more data.” (see [article](https://www.forbes.com/sites/scottcleland/2011/10/03/googles-infringenovation-secrets/#54502cb630a6)). However, your zipped dataset should not exceed 200 MB. Not a problem: machine learning algorithms do not need high resolution on the feature values. Do not use floats, use integers quantized on e.g. 100 values (1000 at the maximum). If you do not believe me: run a baseline method and decrease the resolution of your features until performance degrades significantly.
 
 ### 2. Split:
 Chalab wants to split your data 3-way into a:
@@ -21,6 +23,7 @@ Chalab wants to split your data 3-way into a:
 <li> (final) test set (also with labels concealed to the participants)
 </ol>
 The two last sets are both test sets. We need two test sets because we let participants practice solving the problem by making many submissions during a first "development phase", which may last several weeks. They can make up to 5 submissions per day. So in the end, they can "overfit" the validation set easily (basically learn it by heart). We use the (final) test set during the final phase to perform some blind testing: only one try!
+<p> If you wonder how to optimally split the data into training, validation, and test set, think that your role as a challenge organizer is to get small error bars on the TEST set. This [paper](http://people.sabanciuniv.edu/~berrin/cs512/reading/guyon-datasize.pdf) gives you an idea on how to proceed for classification problems. Basically, if you think that the best performing method will yield an error rate of E, then use Ntest = 100/E test examples. So for 1% error, use Ntest = 10000 examples. Generally Ntest = 10000 examples is a good rule-of-thumb, but if you can afford more, use more. You can use a 10 times smaller validation set (it is the problem of the participants if they overfit the validation set). Use the rest as training data.
 
 ### 3.  Metric:
 The performances of the participants are evaluated by comparing the "predictions" they provide in their submissions to the "ground truth" (or "solution"), known only to the organizers. This is achieved by using a metric:
