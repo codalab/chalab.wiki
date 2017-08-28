@@ -1,4 +1,6 @@
-In this page you must supply a so-called "Starting kit" that will allow the participants to create sample code and result submissions. It is good to provide in the starting kit:
+You must supply a so-called "Starting kit" that will allow the participants to create sample code and result submissions. [DOWNLOAD AN EXAMPLE](https://github.com/codalab/chalab/blob/master/chalab/static/chalab/resource/starting_kit.zip)
+
+<p>We recommend to provide in the starting kit:
 <ol>
 <li> A README file (preferably in the form of a iPython notebook.
 <li> Some sample data resembling the task of the challenge, but SMALL for easy download and practice.
