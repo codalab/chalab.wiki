@@ -34,7 +34,7 @@ If the data are supplied without a split into train, valid(ation) and test sets,
 
 # Optional headers
 
-<p> Unrecognized file names will be ignored by Chalab. However, optionally, several other optional files may be provided, including column headings:
+<p> Unrecognized file names will be ignored by Chalab. However, several other optional files may be provided, including column headings:
 <ul>
 <li>DataName_feat.name </li>
 <li>DataName_label.name </li>
