@@ -44,11 +44,9 @@ The files DataName.feat_name and DataName.label_name provide the column headers 
 # Optional public documentation
 <p> We also encourage the organizers to supply optional public documentation files with all datasets:
 <ul>
-<li>DataName_public.info</li>
+<li>DataName_public.info (will be made available to participants).</li>
 </ul>
-You may supply only a subset of all information entries. 
-<p>
-<p>The DataName_public.info file contains the following fields: </p>
+<p>The DataName_public.info file contains the following fields (you may supply only a subset of such fields): </p>
 <ul>
 <li>usage = 'Challenge name'.</li>
 <li>name = 'DataName' (dataset short nickname to be used in file names).</li>
@@ -70,11 +68,11 @@ You may supply only a subset of all information entries.
 <p><small></small> Three fields are of particular importance: <strong>task</strong>, <strong>metric</strong>, and <strong>time_budget</strong>. They vary from dataset to dataset. If code is submitted, training and testing must be done within the time budget, including data reading and result writing to file. The results will be evaluated with the given metric for the given task. Some metrics are computed differently for multilabel and multiclass classification. WARNING: Editing the "info" file with an editor may introduce special characters that will render it unreadable by our sample code.</p>
 
 # Optional private documentation
-If you also include:
+You may also include:
 <ul>
 <li>DataName_private.info (will be kept confidential)</li>
 </ul>
-this file will be not be downloadable by participants, but will be kept as documentation with the datasets, for further reference.
+This file will be NOT be downloadable by participants, it will be kept as documentation for you, for further reference.
 
 <p>The DataName_private.info file contains the following fields: </p>
 
