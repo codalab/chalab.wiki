@@ -1,3 +1,5 @@
+Use "Pick another dataset" if you want to change dataset.
+
 In this version of Chalab, datasets must be formatted in the AutoML format. [DOWNLOAD AN EXAMPLE](https://github.com/codalab/chalab/blob/master/chalab/static/chalab/resource/iris.zip).
 
 <p><em><strong>Organizers are encouraged to propose tasks of **CLASSIFICATION** (binary, multi-label, or multi-class) or **REGRESSION** (predictions of a continuous variable). The datasets can cover a wide range of application areas, such as pharmacology, medicine, marketing, ecology, text, image, video and speech processing and span a range difficulties (sparsity, missing data, noise, categorical variables, etc.). BUT, all datasets must be pre-formatted in a <b>fixed-length feature-based representation</b>. The number of variables and samples can vary between thousands and millions. BUT, the size of the zipped achieve containing ALL the data, must <b>not exceed 200 MB</b>.</strong></em></p>
