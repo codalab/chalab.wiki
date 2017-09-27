@@ -32,14 +32,20 @@ If the data are supplied without a split into train, valid(ation) and test sets,
 <li><strong>Solution files</strong>: Target values (one value or vector per line, corresponding to the target values of one sample). The solution files of the validation and test data are hidden to the participants. The goal of the challenge is to produce prediction values for these solution files.</li>
 </ul>
 
-# Optional headers
+# Optional header files and type files
 
 <p> Unrecognized file names will be ignored by Chalab. However, several other optional files may be provided, including column headings:
 <ul>
 <li>DataName_feat.name </li>
 <li>DataName_label.name </li>
 </ul>
-The files DataName.feat_name and DataName.label_name provide the column headers of data files (features) and solution files (labels) respectively. They are text files with one entry per line (for each column header). These two files will be made available to participants. They can be useful for data visualisation purposes. <p>
+The files DataName.feat_name and DataName.label_name provide the column headers of data files (features) and solution files (labels) respectively. They are text files with one entry per line (for each column header). These two files will be made available to participants. They can be useful for data visualisation purposes. 
+<p>
+Also optionally, you may supply the feature types (Numerical, Binary, or Categorical) is file:
+<ul>
+<li>DataName_feat.type </li>
+</ul>
+The number of lines in this text file is the same as the number of features.
 
 # Optional public documentation
 <p> We also encourage the organizers to supply optional public documentation files with all datasets:
