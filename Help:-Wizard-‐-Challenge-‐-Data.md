@@ -1,5 +1,7 @@
 Use "Pick another dataset" if you want to change dataset.
 
+# AutoML format
+
 In this version of Chalab, datasets must be formatted in the AutoML format. [DOWNLOAD AN EXAMPLE](https://github.com/codalab/chalab/blob/master/chalab/static/chalab/resource/iris.zip).
 
 <p><em><strong>Organizers are encouraged to propose tasks of **CLASSIFICATION** (binary, multi-label, or multi-class) or **REGRESSION** (predictions of a continuous variable). The datasets can cover a wide range of application areas, such as pharmacology, medicine, marketing, ecology, text, image, video and speech processing and span a range difficulties (sparsity, missing data, noise, categorical variables, etc.). BUT, all datasets must be pre-formatted in a <b>fixed-length feature-based representation</b>. The number of variables and samples can vary between thousands and millions. BUT, the size of the zipped achieve containing ALL the data, must <b>not exceed 200 MB</b>.</strong></em></p>
@@ -30,6 +32,8 @@ If the data are supplied without a split into train, valid(ation) and test sets,
 <li><strong>Solution files</strong>: Target values (one value or vector per line, corresponding to the target values of one sample). The solution files of the validation and test data are hidden to the participants. The goal of the challenge is to produce prediction values for these solution files.</li>
 </ul>
 
+# Optional files
+
 <p> Unrecognized file names will be ignored by Chalab. However, optionally, several other helper files may be provided, including:
 <ul>
 <li>DataName_feat.name </li>
@@ -37,6 +41,8 @@ If the data are supplied without a split into train, valid(ation) and test sets,
 <li>DataName_sample.name </li>
 </ul>
 The files DataName.feat_name and DataName.label_name provide the column headers of data files (features) and solution files (labels) respectively. The file DataName_sample.name provides column headers of label/solution/target files. They are text files with one entry per line (for each column header). These three files will be made available to the participants. They can be useful for data visualisation purposes. <p>
+
+***
 <p> We also encourage the organizers to supply (OPTIONAL) documentation files:
 <ul>
 <li>DataName_public.info (will be made available to the participants)</li>
