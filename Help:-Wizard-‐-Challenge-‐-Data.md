@@ -34,8 +34,9 @@ If the data are supplied without a split into train, valid(ation) and test sets,
 <ul>
 <li>DataName_feat.name </li>
 <li>DataName_label.name </li>
+<li>DataName_sample.name </li>
 </ul>
-The files DataName.feat_name and DataName.label_name provide the column headers of data files (features) and solution files (labels) respectively. They are text files with one entry per line (for each column header). These two files will be made available to the participants. They can be useful for data visualisation purposes. <p>
+The files DataName.feat_name and DataName.label_name provide the column headers of data files (features) and solution files (labels) respectively. The file DataName_sample.name provides column headers of label/solution/target files. They are text files with one entry per line (for each column header). These three files will be made available to the participants. They can be useful for data visualisation purposes. <p>
 <p> We also encourage the organizers to supply (OPTIONAL) documentation files:
 <ul>
 <li>DataName_public.info (will be made available to the participants)</li>
