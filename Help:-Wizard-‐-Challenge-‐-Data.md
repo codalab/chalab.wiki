@@ -41,11 +41,10 @@ If the data are supplied without a split into train, valid(ation) and test sets,
 </ul>
 The files DataName.feat_name and DataName.label_name provide the column headers of data files (features) and solution files (labels) respectively. They are text files with one entry per line (for each column header). These two files will be made available to participants. They can be useful for data visualisation purposes. <p>
 
-# Optional documentation
-<p> We also encourage the organizers to supply (OPTIONAL) documentation files:
+# Optional public documentation
+<p> We also encourage the organizers to supply optional public documentation files with all datasets:
 <ul>
-<li>DataName_public.info (will be made available to the participants)</li>
-<li>DataName_private.info (will be kept confidential)</li>
+<li>DataName_public.info</li>
 </ul>
 You may supply only a subset of all information entries. 
 <p>
@@ -69,6 +68,13 @@ You may supply only a subset of all information entries.
 <li><strong>time_budget</strong> = the time budget in seconds. In this version of Chalab, we impose a maximum of 500 seconds of execution time per submission.</li>
 </ul>
 <p><small></small> Three fields are of particular importance: <strong>task</strong>, <strong>metric</strong>, and <strong>time_budget</strong>. They vary from dataset to dataset. If code is submitted, training and testing must be done within the time budget, including data reading and result writing to file. The results will be evaluated with the given metric for the given task. Some metrics are computed differently for multilabel and multiclass classification. WARNING: Editing the "info" file with an editor may introduce special characters that will render it unreadable by our sample code.</p>
+
+# Optional private documentation
+If you also include:
+<ul>
+<li>DataName_private.info (will be kept confidential)</li>
+</ul>
+this file will be not be downloadable by participants, but will be kept as documentation with the datasets, for further reference.
 
 <p>The DataName_private.info file contains the following fields: </p>
 
