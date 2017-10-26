@@ -61,6 +61,6 @@ In this <a href="https://github.com/codalab/chalab/wiki/Help:-Wizard-%E2%80%90-C
 Last but not least, you must provide information to your participants on what your challenge is about (overview), how you are going to rank them (evaluation), give them instructions on how to prepare a submission (get data, etc.), and inform them about the rules (terms and conditions). This is supplied in the form of HTML pages, which will appear automatically in your challenge website. We recommend that you include a pictures, a slide show, or even a video describing the objectives of your challenge to motivate participants. Check the videos that students created to present <a href="https://sites.google.com/a/chalearn.org/saclay/">challenges they designed</a> a project.
 
 # For developers
-[Basic tests]()
+[Basic tests](https://github.com/codalab/chalab/wiki/Developers:-Basic-Tests)
 
 
