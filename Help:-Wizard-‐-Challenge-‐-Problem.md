@@ -19,8 +19,5 @@ command: python $program/run.py $input $output
 ```
 
 ### Submission of libraries or source code
-You must supply a so-called "Ingestion Program" that reads data and participants' submissions if you ask the participants for instance to supply a python class `model.py` that is NOT executable. Your ingestion program will then read the data and call that class to train and test the predictive model. We provide an example of [ingestion program for the Iris challenge](https://www.dropbox.com/s/bdhkhlxbkweo52r/iris_ingestion_program.zip?dl=0).
+You must supply a so-called "Ingestion Program" that reads data and participants' submissions if you ask the participants for instance to supply a python class `model.py` that is NOT executable. Your ingestion program will then read the data and call that class to train and test the predictive model. We provide an example of [ingestion program for the Iris challenge](https://github.com/codalab/competition-examples/blob/master/chalab-examples/Iris/iris_ingestion_program.zip).
 
-We recommend to do the following for an ingestion program:
-
-_*Link to ingestion program documentation coming soon*_
